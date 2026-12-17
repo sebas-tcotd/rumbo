@@ -27,7 +27,7 @@ opt-level = 3
 rapier3d = { version = "=0.36.1", default-features = false, features = ["std", "dim3", "f32", "enhanced-determinism"] }
 # Must match the wasm-bindgen-cli that wasm-pack 0.15.1 downloads (it reads Cargo.lock).
 wasm-bindgen = "=0.2.130"
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.230", features = ["derive"] }
 serde_json = { version = "=1.0.154", features = ["float_roundtrip"] }  # same in native and WASM
 libm = "=0.2.16"
 tiff = "=0.11.3"
