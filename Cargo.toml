@@ -35,7 +35,7 @@ tiff = "=0.11.3"
 track-format = { path = "crates/track-format" }
 postcard = { version = "=1.1.3", default-features = false, features = ["alloc"] }
 blake3 = "=1.8.4"
-thiserror = "=2.0.21"
+thiserror = "=2.0.27"
 
 # Lints for every crate (story 0.7, ADR-005). Each crate opts in with `[lints] workspace = true`;
 # ci/layers/check.mjs fails when one does not. CI runs clippy with `-D warnings -A clippy::pedantic`:
